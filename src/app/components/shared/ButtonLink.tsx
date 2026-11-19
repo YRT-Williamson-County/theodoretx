@@ -1,0 +1,25 @@
+// React
+import type { ReactNode } from "react";
+
+type ButtonLinkProps = {
+  href: string;
+  variant: "donate" | "outline";
+  children: ReactNode;
+};
+
+const variants: Record<ButtonLinkProps["variant"], string> = {
+  donate: "btn-secondary ring-2 ring-accent",
+  outline:
+    "btn-ghost border-base-100 text-base-100 hover:bg-base-100 " +
+    "hover:text-primary",
+};
+
+// A link styled as one of the campaign's two button styles.
+export const ButtonLink = ({ href, variant, children }: ButtonLinkProps) => (
+  <a
+    href={href}
+    className={`btn btn-lg w-56 font-bold tracking-[0.12em] uppercase ${variants[variant]}`}
+  >
+    {children}
+  </a>
+);

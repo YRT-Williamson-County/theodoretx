@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+/* No built-in DaisyUI themes: the campaign theme below is the only one. */
+@plugin "daisyui" {
+  themes: false;
+}
+
+@plugin "daisyui/theme" {
+  name: "theodore";
+  default: true;
+  color-scheme: light;
+
+  --color-base-100: #ffffff;
+  --color-base-200: #f4f5fa;
+  --color-base-300: #dfe3ee;
+  --color-base-content: #1f2937;
+
+  /* Navy */
+  --color-primary: #0a2463;
+  --color-primary-content: #ffffff;
+  /* Texas red */
+  --color-secondary: #b30f1c;
+  --color-secondary-content: #ffffff;
+  /* Blush, for the surname in the hero */
+  --color-accent: #f6d3df;
+  --color-accent-content: #0a2463;
+  /* Deep navy, for the pledge band */
+  --color-neutral: #071a4a;
+  --color-neutral-content: #ffffff;
+
+  --color-info: #0a2463;
+  --color-info-content: #ffffff;
+  --color-success: #15803d;
+  --color-success-content: #ffffff;
+  --color-warning: #b45309;
+  --color-warning-content: #ffffff;
+  --color-error: #b30f1c;
+  --color-error-content: #ffffff;
+
+  --radius-selector: 0;
+  --radius-field: 0;
+  --radius-box: 0;
+  --size-selector: 0.25rem;
+  --size-field: 0.25rem;
+  --border: 2px;
+  --depth: 0;
+  --noise: 0;
+}
+
+/* System fonts: nothing to download, no layout shift. */
+@theme {
+  --font-sans:
+    "Helvetica Neue", Helvetica, Arial, ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@layer components {
+  /* Page-width wrapper used by every section. */
+  .site-container {
+    @apply mx-auto w-full max-w-6xl px-6;
+  }
+
+  /* Small red label above a heading ("ABOUT", "WHERE I STAND"). */
+  .eyebrow {
+    @apply text-xs font-bold tracking-[0.15em] uppercase;
+  }
+
+  /* Big navy section heading. */
+  .section-title {
+    @apply text-primary text-3xl font-bold tracking-wide uppercase sm:text-4xl;
+  }
+}
