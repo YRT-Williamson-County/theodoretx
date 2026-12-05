@@ -15,20 +15,20 @@
   --color-base-300: #dfe3ee;
   --color-base-content: #1f2937;
 
-  /* Navy */
-  --color-primary: #0a2463;
+  /* Dark navy: the one blue on the site */
+  --color-primary: #071a4a;
   --color-primary-content: #ffffff;
   /* Texas red */
   --color-secondary: #b30f1c;
   --color-secondary-content: #ffffff;
   /* Blush, for the surname in the hero */
   --color-accent: #f6d3df;
-  --color-accent-content: #0a2463;
-  /* Deep navy, for the pledge band */
+  --color-accent-content: #071a4a;
+  /* Same navy as primary, for the pledge band */
   --color-neutral: #071a4a;
   --color-neutral-content: #ffffff;
 
-  --color-info: #0a2463;
+  --color-info: #071a4a;
   --color-info-content: #ffffff;
   --color-success: #15803d;
   --color-success-content: #ffffff;

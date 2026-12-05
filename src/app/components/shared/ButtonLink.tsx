@@ -18,7 +18,7 @@ const variants: Record<ButtonLinkProps["variant"], string> = {
 export const ButtonLink = ({ href, variant, children }: ButtonLinkProps) => (
   <a
     href={href}
-    className={`btn btn-lg w-56 font-bold tracking-[0.12em] uppercase ${variants[variant]}`}
+    className={`btn btn-lg w-full max-w-72 text-base font-bold tracking-[0.12em] whitespace-nowrap uppercase sm:text-lg ${variants[variant]}`}
   >
     {children}
   </a>
