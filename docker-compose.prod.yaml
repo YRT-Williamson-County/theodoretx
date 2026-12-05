@@ -1,7 +1,0 @@
-services:
-  theodore:
-    build:
-      context: .
-      dockerfile: Dockerfiles/Dockerfile.prod
-    ports:
-      - "5174:8080"

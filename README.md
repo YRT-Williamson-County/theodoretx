@@ -1,7 +1,7 @@
 # Theodore Schramm — campaign website
 
 A one-page static site: React 19, React Router, Tailwind 4 and DaisyUI 5,
-built with Vite and served by nginx.
+built with Vite into plain static files.
 
 ## Run it
 
@@ -18,15 +18,19 @@ yarn test --run
 yarn build && yarn preview   # then run Lighthouse on the preview URL
 ```
 
-## Production container
+## Build
 
 ```sh
-docker compose -f docker-compose.prod.yaml up --build
+yarn build    # writes the bundled site to dist/
 ```
 
-nginx serves the build on http://localhost:5174 with security headers
-(`Content-Security-Policy`, `X-Content-Type-Options`, `Referrer-Policy`,
-`frame-ancestors`) and long caching for hashed assets.
+Upload the contents of `dist/` to any static host, and configure the host to:
+
+- serve `index.html` for paths that match no file, so the app's routes work;
+- cache `assets/` long-term (the file names are hashed) but not `index.html`;
+- send security headers: `Content-Security-Policy` (including
+  `frame-ancestors 'none'`), `X-Content-Type-Options: nosniff` and
+  `Referrer-Policy: strict-origin-when-cross-origin`.
 
 ## Editing the site
 
@@ -36,4 +40,3 @@ nginx serves the build on http://localhost:5174 with security headers
   update `width`/`height` in `Hero.tsx` and `AboutSection.tsx` if the size
   changes.
 - **Donate button:** set `donateUrl` in `src/lib/content/site.ts`.
-"# Theodoretx" 
