@@ -5,6 +5,13 @@ files. No backend, no runtime data fetching. Read the root
 `CLAUDE.md` and `CONTRIBUTING.md` first: branch off master, open a pull request,
 never commit to master.
 
+## Deployment
+
+The site is meant to be compiled into a bundle (`yarn build`, output in
+`dist/`) and served as static files. To keep costs minimal, don't add Docker,
+containers, an application server, server-side rendering, serverless functions
+or a database unless the user asks for it.
+
 ## Layout
 
 ```
