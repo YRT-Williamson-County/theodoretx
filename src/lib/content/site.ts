@@ -6,8 +6,7 @@ export const site: SiteT = {
   tagline: "The State of Texas",
   url: "https://theodoretx.com",
   domain: "theodoretx.com",
-  // TODO: replace with the campaign's real donation page.
-  donateUrl: "/#contact",
+  donateUrl: "https://secure.fundhero.com/therealtheodoretx",
   disclaimer:
     "Political advertising. Paid for by the Theodore Schramm Campaign.",
 };
@@ -15,7 +14,7 @@ export const site: SiteT = {
 export const navItems: NavItemT[] = [
   { label: "About", href: "/#about" },
   { label: "Issues", href: "/#issues" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Donate", href: "/#donate" },
 ];
 
 export const hero = {
@@ -45,7 +44,8 @@ export const pledge = {
     "do have is you. I am a Texan. I am your neighbor.",
 };
 
-export const contact = {
+export const donate = {
   heading: "The State of Texas",
-  body: "This is a draft rewrite. It is not live on theodoretx.com yet.",
+  body: "Chip in to support the campaign.",
+  buttonLabel: "Donate",
 };

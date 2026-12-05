@@ -24,6 +24,6 @@ describe("issues", () => {
 describe("navItems", () => {
   it("links only to sections that exist on the home page", () => {
     const targets = navItems.map((item) => item.href);
-    expect(targets).toEqual(["/#about", "/#issues", "/#contact"]);
+    expect(targets).toEqual(["/#about", "/#issues", "/#donate"]);
   });
 });

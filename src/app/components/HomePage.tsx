@@ -1,6 +1,6 @@
 // Components
 import { AboutSection } from "./home/AboutSection";
-import { ContactSection } from "./home/ContactSection";
+import { DonateSection } from "./home/DonateSection";
 import { Hero } from "./home/Hero";
 import { IssuesSection } from "./home/IssuesSection";
 import { PledgeBand } from "./home/PledgeBand";
@@ -19,6 +19,6 @@ export const HomePage = () => (
     <AboutSection />
     <IssuesSection />
     <PledgeBand />
-    <ContactSection />
+    <DonateSection />
   </>
 );
